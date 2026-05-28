@@ -1,0 +1,261 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    padding: 30px 15px;
+
+    font-family: 'Poppins', sans-serif;
+
+    background:
+        linear-gradient(rgba(20,20,40,0.7), rgba(20,20,40,0.7)),
+        url('https://images.unsplash.com/photo-1507413245164-6160d8298b31?q=80&w=1600&auto=format&fit=crop');
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+}
+
+/* Floating emojis */
+.floating-icons span{
+    position: absolute;
+
+    font-size: 2rem;
+
+    animation: float 10s linear infinite;
+
+    opacity: 0.7;
+}
+
+.floating-icons span:nth-child(1){
+    top: 10%;
+    left: 10%;
+}
+
+.floating-icons span:nth-child(2){
+    top: 20%;
+    right: 15%;
+}
+
+.floating-icons span:nth-child(3){
+    bottom: 15%;
+    left: 20%;
+}
+
+.floating-icons span:nth-child(4){
+    bottom: 20%;
+    right: 10%;
+}
+
+.floating-icons span:nth-child(5){
+    top: 50%;
+    left: 5%;
+}
+
+.floating-icons span:nth-child(6){
+    top: 60%;
+    right: 8%;
+}
+
+.floating-icons span:nth-child(7){
+    top: 5%;
+    left: 45%;
+}
+
+/* Main card */
+.container{
+    width: 90%;
+    max-width: 750px;
+
+    padding: 50px;
+
+    text-align: center;
+
+    border-radius: 30px;
+
+    background: rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 0 40px rgba(0,0,0,0.4);
+
+    animation: fadeIn 1.5s ease;
+
+    margin: 20px 0;
+}
+
+/* Heading */
+h1{
+    font-size: 3.2rem;
+
+    line-height: 1.2;
+
+    margin-bottom: 25px;
+
+    color: #FFD6FF;
+
+    text-shadow: 0 0 15px rgba(255,255,255,0.3);
+}
+
+/* Text */
+.main-text{
+    font-size: 1.25rem;
+
+    line-height: 1.8;
+
+    margin-bottom: 20px;
+}
+
+.sub-text{
+    font-size: 1rem;
+
+    opacity: 0.9;
+
+    margin-bottom: 35px;
+}
+
+/* Button */
+button{
+    padding: 16px 35px;
+
+    border: none;
+    border-radius: 50px;
+
+    background: linear-gradient(135deg, #FF90E8, #B892FF);
+
+    color: white;
+
+    font-size: 1rem;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: scale(1.08);
+
+    box-shadow: 0 0 20px rgba(255,255,255,0.4);
+}
+
+/* Secret note */
+#secret-message{
+    margin-top: 30px;
+
+    padding: 25px;
+
+    display: none;
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.12);
+
+    font-size: 1.05rem;
+
+    line-height: 1.8;
+
+    animation: popUp 0.5s ease;
+}
+
+/* Animations */
+@keyframes fadeIn{
+
+    from{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes popUp{
+
+    from{
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to{
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes float{
+
+    0%{
+        transform: translateY(0px);
+    }
+
+    50%{
+        transform: translateY(-15px);
+    }
+
+    100%{
+        transform: translateY(0px);
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px){
+
+    body{
+        align-items: flex-start;
+    }
+
+    .container{
+        width: 95%;
+
+        padding: 30px 20px;
+
+        border-radius: 25px;
+    }
+
+    h1{
+        font-size: 2rem;
+    }
+
+    .main-text{
+        font-size: 1rem;
+
+        line-height: 1.6;
+    }
+
+    .sub-text{
+        font-size: 0.95rem;
+    }
+
+    button{
+        width: 100%;
+
+        padding: 15px 20px;
+
+        font-size: 1rem;
+    }
+
+    #secret-message{
+        font-size: 0.95rem;
+
+        padding: 20px;
+    }
+
+    .floating-icons span{
+        font-size: 1.5rem;
+    }
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Good Luck Jess 🧠✨</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="floating-icons">
+        <span>🧠</span>
+        <span>📚</span>
+        <span>☕</span>
+        <span>✨</span>
+        <span>🩷</span>
+        <span>😵‍💫</span>
+        <span>📝</span>
+    </div>
+
+    <div class="container">
+
+        <h1>
+            GOOD LUCK<br>
+            All the best with your paper, you've got this! 🧠💜
+        </h1>
+
+        <p class="main-text">
+            Your final paper is tomorrow soooo this is your official reminder
+            that you're smart and capable of achieving the results you want.✨
+        </p>
+
+        <p class="sub-text">
+            Go destroy that exam and then enjoy your freedom afterwards 😌
+        </p>
+
+        <button onclick="toggleMessage()">
+            Secret Motivation Button 👀
+        </button>
+
+        <div id="secret-message">
+            I know you've probably stressed a lot over these past exams,
+            but honestly I think you're going to do amazing, just do the best you can .
+            After tomorrow you can finally breathe again 😊
+            <br><br>
+            Go crush that paper ms Psychology🧠
+        </div>
+
+    </div>
+
+    <script>
+
+        function toggleMessage() {
+
+            const message = document.getElementById("secret-message");
+
+            if (message.style.display === "block") {
+                message.style.display = "none";
+            }
+
+            else {
+                message.style.display = "block";
+            }
+        }
+
+    </script>
+
+</body>
+</html>
+
